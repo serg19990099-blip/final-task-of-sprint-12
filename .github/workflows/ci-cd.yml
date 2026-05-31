@@ -42,3 +42,7 @@ jobs:
           tags: |
             ${{ secrets.DOCKERHUB_USERNAME }}/parcel-app:${{ github.ref_name }}
             ${{ secrets.DOCKERHUB_USERNAME }}/parcel-app:latest
+
+
+
+            
